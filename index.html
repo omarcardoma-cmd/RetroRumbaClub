@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Rumba Club - Revive las Mejores Épocas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1 class="logo-text">🪩 RETRO RUMBA CLUB 🪩</h1>
+                    <p class="slogan">¡Donde la nostalgia cobra vida!</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#historia" class="nav-link">Nuestra Historia</a></li>
+                    <li><a href="#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="#menu" class="nav-link">Menú & Bebidas</a></li>
+                    <li><a href="#eventos" class="nav-link">Eventos</a></li>
+                    <li><a href="#reservas" class="nav-link">Reservas</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="hero-title">¡Revive las Mejores Épocas!</h2>
+                <p class="hero-subtitle">Sumérgete en un viaje en el tiempo donde los 70, 80 y 90 cobran vida con música, baile y diversión sin límites</p>
+                <div class="hero-buttons">
+                    <a href="#reservas" class="btn btn-primary">Reserva tu Mesa</a>
+                    <a href="#eventos" class="btn btn-secondary">Ver Eventos</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="disco-ball"></div>
+                <div class="neon-lights">
+                    <div class="light light-1"></div>
+                    <div class="light light-2"></div>
+                    <div class="light light-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="music-controls">
+            <div class="music-prompt" id="musicPrompt">
+                <i class="fas fa-play"></i>
+                <span>¡Haz clic para activar la música!</span>
+            </div>
+            <div class="music-controls-extended" id="musicControls" style="display: none;">
+                <button id="playBtn" class="music-control-btn" title="Reproducir">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button id="pauseBtn" class="music-control-btn" title="Pausar">
+                    <i class="fas fa-pause"></i>
+                </button>
+                <button id="stopBtn" class="music-control-btn" title="Detener">
+                    <i class="fas fa-stop"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nuestra Historia -->
+    <section id="historia" class="section historia">
+        <div class="container">
+            <h2 class="section-title">🎶 Nuestra Historia</h2>
+            <div class="historia-content">
+                <div class="historia-text">
+                    <p class="historia-intro">En el corazón de Cúcuta, nació un sueño: crear un espacio donde la magia de las décadas doradas de la música nunca se desvanezca.</p>
+                    
+                    <p>Retro Rumba Club nació de la pasión por revivir aquellos momentos inolvidables cuando la música era el lenguaje universal que unía a generaciones. Inspirados por las noches de los 70 con sus discotecas legendarias, la energía electrizante de los 80 y la diversidad musical de los 90, decidimos crear un santuario donde cada noche es una celebración del pasado y el presente.</p>
+                    
+                    <p>Nuestro concepto va más allá de simplemente reproducir música clásica. Aquí, cada detalle está cuidadosamente diseñado para transportarte en el tiempo: desde la decoración con bolas de disco y luces de neón hasta nuestro personal vestido con atuendos de época que no solo sirve, sino que anima y crea experiencias únicas.</p>
+                    
+                    <p>Creemos que la música tiene el poder de conectar generaciones, despertar recuerdos y crear nuevos momentos mágicos. Por eso, cada noche en Retro Rumba Club es una invitación a bailar, cantar, reír y crear recuerdos que durarán para siempre.</p>
+                </div>
+                <div class="historia-visual">
+                    <div class="retro-card">
+                        <div class="card-content">
+                            <h3>1970s</h3>
+                            <p>Disco Fever</p>
+                        </div>
+                    </div>
+                    <div class="retro-card">
+                        <div class="card-content">
+                            <h3>1980s</h3>
+                            <p>Synth Pop</p>
+                        </div>
+                    </div>
+                    <div class="retro-card">
+                        <div class="card-content">
+                            <h3>1990s</h3>
+                            <p>Dance Revolution</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería Retro -->
+    <section id="galeria" class="section galeria">
+        <div class="container">
+            <h2 class="section-title">📸 Galería Retro</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="ambientenocturno.jpg" alt="Ambiente Nocturno del Retro Rumba Club" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Ambiente Nocturno</h3>
+                        <p>La magia de las noches retro</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Pistabaile.jpg" alt="Pista de Baile del Retro Rumba Club" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Pista de Baile</h3>
+                        <p>¡Baila al ritmo de la música retro!</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="retrobar.jpg" alt="Bar Retro del Retro Rumba Club" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Bar Retro</h3>
+                        <p>Cócteles clásicos y ambiente único</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Tematica.jpg" alt="Noches Temáticas del Retro Rumba Club" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Noches Temáticas</h3>
+                        <p>Eventos especiales cada semana</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="concursobaile.jpg" alt="Concursos de Baile del Retro Rumba Club" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Concursos</h3>
+                        <p>Demuestra tus pasos de baile</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="momentosmagicos.jpg" alt="Momentos Mágicos del Retro Rumba Club" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Momentos Mágicos</h3>
+                        <p>Recuerdos que duran para siempre</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú & Bebidas -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <h2 class="section-title">🍸 Menú & Bebidas</h2>
+            <div class="menu-content">
+                <div class="menu-category">
+                    <h3 class="category-title">Cócteles Clásicos</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <h4>Disco Martini</h4>
+                            <p>Vodka premium, vermut seco, aceitunas con glitter</p>
+                            <span class="price">$12.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>Neon Margarita</h4>
+                            <p>Tequila, triple sec, lima, sal de colores</p>
+                            <span class="price">$10.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>80's Cosmopolitan</h4>
+                            <p>Vodka, cointreau, arándanos, lima</p>
+                            <span class="price">$11.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>Disco Ball Daiquiri</h4>
+                            <p>Ron blanco, lima, azúcar, hielo picado</p>
+                            <span class="price">$9.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-category">
+                    <h3 class="category-title">Bebidas Premium</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <h4>Champagne Retro</h4>
+                            <p>Champagne francés con frutos rojos</p>
+                            <span class="price">$25.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>Whiskey Vintage</h4>
+                            <p>Selección de whiskeys añejos</p>
+                            <span class="price">$15.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>Gin Tonic Artesanal</h4>
+                            <p>Gin premium con tónicas especiales</p>
+                            <span class="price">$13.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-category">
+                    <h3 class="category-title">Picadas Retro</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <h4>Platter Disco</h4>
+                            <p>Quesos, embutidos, frutos secos, aceitunas</p>
+                            <span class="price">$18.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>Nachos 80's</h4>
+                            <p>Nachos con queso fundido, jalapeños, guacamole</p>
+                            <span class="price">$12.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>Wings Retro</h4>
+                            <p>Alitas de pollo con salsas especiales</p>
+                            <span class="price">$15.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <h4>Sliders Vintage</h4>
+                            <p>Mini hamburguesas con ingredientes premium</p>
+                            <span class="price">$16.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eventos Temáticos -->
+    <section id="eventos" class="section eventos">
+        <div class="container">
+            <h2 class="section-title">🪩 Eventos Temáticos</h2>
+            <div class="eventos-grid">
+                <div class="evento-card">
+                    <div class="evento-date">
+                        <span class="day">04</span>
+                        <span class="month">OCT</span>
+                    </div>
+                    <div class="evento-content">
+                        <h3>Noche Disco Salsa</h3>
+                        <p>Los mejores hits de los 70s con concursos de baile y premios especiales</p>
+                        <div class="evento-details">
+                            <span><i class="fas fa-clock"></i> 9:00 PM</span>
+                            <span><i class="fas fa-ticket-alt"></i> Entrada Libre</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evento-card">
+                    <div class="evento-date">
+                        <span class="day">11</span>
+                        <span class="month">OCT</span>
+                    </div>
+                    <div class="evento-content">
+                        <h3>80's Merengues Night</h3>
+                        <p>Música merengue de los 80's con luces y ambiente discotequero</p>
+                        <div class="evento-details">
+                            <span><i class="fas fa-clock"></i> 9:00 PM</span>
+                            <span><i class="fas fa-ticket-alt"></i> $5.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evento-card">
+                    <div class="evento-date">
+                        <span class="day">18</span>
+                        <span class="month">OCT</span>
+                    </div>
+                    <div class="evento-content">
+                        <h3>90's Dance Revolution</h3>
+                        <p>Los hits más bailables de los 90s con DJ en vivo</p>
+                        <div class="evento-details">
+                            <span><i class="fas fa-clock"></i> 9:00 PM</span>
+                            <span><i class="fas fa-ticket-alt"></i> Entrada Libre</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evento-card">
+                    <div class="evento-date">
+                        <span class="day">31</span>
+                        <span class="month">OCT</span>
+                    </div>
+                    <div class="evento-content">
+                        <h3>Noche de Brujas Retro</h3>
+                        <p>Con disfraces celebraremos Halloween, concursos y baile</p>
+                        <div class="evento-details">
+                            <span><i class="fas fa-clock"></i> 8:00 PM</span>
+                            <span><i class="fas fa-ticket-alt"></i> Entrada Libre</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservas" class="section reservas">
+        <div class="container">
+            <h2 class="section-title">📅 Reserva tu Mesa</h2>
+            <div class="reservas-content">
+                <div class="reserva-info">
+                    <h3>¡Asegura tu lugar en la mejor noche!</h3>
+                    <p>Reserva tu mesa y disfruta de una experiencia única con servicio VIP, cócteles exclusivos y la mejor música retro.</p>
+                    <div class="beneficios">
+                        <div class="beneficio">
+                            <i class="fas fa-star"></i>
+                            <span>Servicio VIP</span>
+                        </div>
+                        <div class="beneficio">
+                            <i class="fas fa-cocktail"></i>
+                            <span>Cóctel de Bienvenida</span>
+                        </div>
+                        <div class="beneficio">
+                            <i class="fas fa-music"></i>
+                            <span>Música en Vivo</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="reserva-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="fecha">Fecha</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="hora">Hora</label>
+                        <select id="hora" name="hora" required>
+                            <option value="">Selecciona una hora</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="20:30">8:30 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                            <option value="21:30">9:30 PM</option>
+                            <option value="22:00">10:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="personas">Número de Personas</label>
+                        <select id="personas" name="personas" required>
+                            <option value="">Selecciona</option>
+                            <option value="2">2 personas</option>
+                            <option value="4">4 personas</option>
+                            <option value="6">6 personas</option>
+                            <option value="8">8 personas</option>
+                            <option value="10">10+ personas</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="comentarios">Comentarios Especiales</label>
+                        <textarea id="comentarios" name="comentarios" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Reservar Mesa</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section contacto">
+        <div class="container">
+            <h2 class="section-title">📞 Contacto</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="contacto-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Calle de la Nostalgia #123<br>Zona Rosa, Ciudad</p>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+57 (1) 234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@retrorumbaclub.com</p>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Miércoles - Domingo<br>8:00 PM - 3:00 AM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="redes-sociales">
+                    <h3>Síguenos en Redes</h3>
+                    <div class="redes-links">
+                        <a href="#" class="red-social">
+                            <i class="fab fa-facebook"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="red-social">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="#" class="red-social">
+                            <i class="fab fa-tiktok"></i>
+                            <span>TikTok</span>
+                        </a>
+                        <a href="#" class="red-social">
+                            <i class="fab fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>🪩 RETRO RUMBA CLUB 🪩</h3>
+                    <p>¡Donde la nostalgia cobra vida!</p>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2024 Retro Rumba Club. Todos los derechos reservados.</p>
+                    <p>Mayores de 18 años | Consumo responsable</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio para música de fondo -->
+    <audio id="backgroundMusic" loop>
+        <source src="Audio1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
